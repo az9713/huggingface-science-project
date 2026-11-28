@@ -1,0 +1,22 @@
+[
+  {
+    "path": "bay-area-microclimate.html",
+    "bytes": 89901,
+    "sha256": "efec1df5063842c33cd10cb430d112545280a9b38ba5224292555c1dc82627b3"
+  },
+  {
+    "path": "bay-area-microclimate.ipynb",
+    "bytes": 40581,
+    "sha256": "9e377787450b133006d9dd21cacd0b7142e3da669f991ae7a53e4ba242c22071"
+  },
+  {
+    "path": "hugging-science (Hugging Science).html",
+    "bytes": 517644,
+    "sha256": "eb2ede920d7d526a30b6dd7e59c60ca0c542c45511f7004f02dbde8ebbaeac9a"
+  },
+  {
+    "path": "transcript.txt",
+    "bytes": 29660,
+    "sha256": "00e348da310abf1ad73266cafd0aa717c552632778077b7297faaf5585fcb1a2"
+  }
+]

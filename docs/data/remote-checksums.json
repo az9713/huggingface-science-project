@@ -1,0 +1,326 @@
+{
+  "verified_utc": "2026-11-28T03:28:13.421378+00:00",
+  "verified_pacific": "2026-11-27T19:28:13.421378-08:00",
+  "commit_before": "cb9310f91315d32148a268f885b85f1e67988b67",
+  "commit_after": "cb9310f91315d32148a268f885b85f1e67988b67",
+  "matched_prepared_files": 36,
+  "missing_files": [],
+  "mismatched_files": [],
+  "remote_files_downloaded": 37,
+  "generated_files_fingerprinted": 1,
+  "all_prepared_files_match": true,
+  "anonymous_access": [
+    {
+      "url": "https://huggingface.co/datasets/az9713/bay-area-airport-temperature-benchmark",
+      "status": 401,
+      "authentication_sent": false,
+      "cookies_sent": false
+    },
+    {
+      "url": "https://huggingface.co/datasets/az9713/bay-area-airport-temperature-benchmark/resolve/main/README.md",
+      "status": 401,
+      "authentication_sent": false,
+      "cookies_sent": false
+    }
+  ],
+  "privacy_before_and_after": "Settings: This dataset is currently private. Only you can see and commit to this dataset.",
+  "visibility_changed": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 2504,
+      "expected_sha256": null,
+      "remote_sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb",
+      "match": null,
+      "status": "Hub-generated fingerprint recorded"
+    },
+    {
+      "path": "PROVENANCE.html",
+      "bytes": 2407,
+      "expected_sha256": "84040788ac84286008790c6807bcf74f2342aa69e7622130db4bef014077640b",
+      "remote_sha256": "84040788ac84286008790c6807bcf74f2342aa69e7622130db4bef014077640b",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "README.md",
+      "bytes": 13853,
+      "expected_sha256": "d5837e760603a260db41fde36b1ee0ddb95b74b79344b59bf315ac793dcdf197",
+      "remote_sha256": "d5837e760603a260db41fde36b1ee0ddb95b74b79344b59bf315ac793dcdf197",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "UPLOAD_MANIFEST.json",
+      "bytes": 4343,
+      "expected_sha256": "ef06b7a95c142976bbc8d7cb8cf6c89de19b197a779863ceb5b7277b3493bb12",
+      "remote_sha256": "ef06b7a95c142976bbc8d7cb8cf6c89de19b197a779863ceb5b7277b3493bb12",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "bay-area-benchmark-results.html",
+      "bytes": 505826,
+      "expected_sha256": "04f0fad16947cec6f0a9cb2d3a7189c2293b6258aff56cc1f8c7bde2c617d79d",
+      "remote_sha256": "04f0fad16947cec6f0a9cb2d3a7189c2293b6258aff56cc1f8c7bde2c617d79d",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "bay-area-microclimate.ipynb",
+      "bytes": 37344,
+      "expected_sha256": "e719953a87e879ece8a7c0be36e04171cbe9a2b7470754f9cb13619d99320560",
+      "remote_sha256": "e719953a87e879ece8a7c0be36e04171cbe9a2b7470754f9cb13619d99320560",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-evidence/environment-versions.json",
+      "bytes": 331,
+      "expected_sha256": "283e1d64dc538f3e15e7042329dd3cee743395450fb79053cdbeeb75d1158894",
+      "remote_sha256": "283e1d64dc538f3e15e7042329dd3cee743395450fb79053cdbeeb75d1158894",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-evidence/executed-smoke.ipynb",
+      "bytes": 70399,
+      "expected_sha256": "a4e43b2d59e9c897e517de35c9b2a5901ebbf64c8c93bae26d9f662cb65de37f",
+      "remote_sha256": "a4e43b2d59e9c897e517de35c9b2a5901ebbf64c8c93bae26d9f662cb65de37f",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-evidence/original/bay-area-microclimate.html",
+      "bytes": 89901,
+      "expected_sha256": "efec1df5063842c33cd10cb430d112545280a9b38ba5224292555c1dc82627b3",
+      "remote_sha256": "efec1df5063842c33cd10cb430d112545280a9b38ba5224292555c1dc82627b3",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-evidence/original/bay-area-microclimate.ipynb",
+      "bytes": 40581,
+      "expected_sha256": "9e377787450b133006d9dd21cacd0b7142e3da669f991ae7a53e4ba242c22071",
+      "remote_sha256": "9e377787450b133006d9dd21cacd0b7142e3da669f991ae7a53e4ba242c22071",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-evidence/results-verification.json",
+      "bytes": 439,
+      "expected_sha256": "8c5b169da5d0700dab66c962e64c784586fff75177af04c6af2638fe80d07d10",
+      "remote_sha256": "8c5b169da5d0700dab66c962e64c784586fff75177af04c6af2638fe80d07d10",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-protocol.json",
+      "bytes": 3266,
+      "expected_sha256": "74bb16731bb923d30b3bc83b5511319a2dda85e8e678764830dc69c50909c05b",
+      "remote_sha256": "74bb16731bb923d30b3bc83b5511319a2dda85e8e678764830dc69c50909c05b",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/develop/fitted-parameters.json",
+      "bytes": 4228,
+      "expected_sha256": "2383b4f772701c7556da88c64a9079531f8e91380762b33b35f7ecdd7a64c3ef",
+      "remote_sha256": "2383b4f772701c7556da88c64a9079531f8e91380762b33b35f7ecdd7a64c3ef",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/develop/manifest.json",
+      "bytes": 348312,
+      "expected_sha256": "ef10eda22aabc8a502ff4d8f9f94b45093fcabe51557fb9dfcb059f693bc7ef4",
+      "remote_sha256": "ef10eda22aabc8a502ff4d8f9f94b45093fcabe51557fb9dfcb059f693bc7ef4",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/frozen-design.json",
+      "bytes": 658,
+      "expected_sha256": "15311240cb66c241b083e877d2000d44d7a178e838877f37b14fd867e63960fe",
+      "remote_sha256": "15311240cb66c241b083e877d2000d44d7a178e838877f37b14fd867e63960fe",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/coverage.csv",
+      "bytes": 925,
+      "expected_sha256": "fac783636b715c3c12639fb1e27afff95418911fdf863f238b5c14ec853f978d",
+      "remote_sha256": "fac783636b715c3c12639fb1e27afff95418911fdf863f238b5c14ec853f978d",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/data/test.csv",
+      "bytes": 533639,
+      "expected_sha256": "62038fba2a308d350ce8964700d993cef3bcfc38180218b39834ae636a80261a",
+      "remote_sha256": "62038fba2a308d350ce8964700d993cef3bcfc38180218b39834ae636a80261a",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/data/train.csv",
+      "bytes": 365820,
+      "expected_sha256": "0abb276dc5212c0f0c84f84bb1d2d5289ace2e77d5ceb11be5e555cebb097621",
+      "remote_sha256": "0abb276dc5212c0f0c84f84bb1d2d5289ace2e77d5ceb11be5e555cebb097621",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/data/validation.csv",
+      "bytes": 133377,
+      "expected_sha256": "a4cc3b325446c0778cf723fd4a3f3b4d31327b6f5915a8efe2ba9edeb4e2da59",
+      "remote_sha256": "a4cc3b325446c0778cf723fd4a3f3b4d31327b6f5915a8efe2ba9edeb4e2da59",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/fitted-parameters.json",
+      "bytes": 4228,
+      "expected_sha256": "2383b4f772701c7556da88c64a9079531f8e91380762b33b35f7ecdd7a64c3ef",
+      "remote_sha256": "2383b4f772701c7556da88c64a9079531f8e91380762b33b35f7ecdd7a64c3ef",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/frozen-selection.json",
+      "bytes": 658,
+      "expected_sha256": "15311240cb66c241b083e877d2000d44d7a178e838877f37b14fd867e63960fe",
+      "remote_sha256": "15311240cb66c241b083e877d2000d44d7a178e838877f37b14fd867e63960fe",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/manifest.json",
+      "bytes": 825974,
+      "expected_sha256": "ece9de30d46f7a553f10bd9038c8eb09e3059d4eba93ef0240e94007a92b9344",
+      "remote_sha256": "ece9de30d46f7a553f10bd9038c8eb09e3059d4eba93ef0240e94007a92b9344",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/paired-comparisons.csv",
+      "bytes": 32436,
+      "expected_sha256": "0af233dec0b2df1d29d112d785e92d72b07ec43459b21dc76056e4fdf385a729",
+      "remote_sha256": "0af233dec0b2df1d29d112d785e92d72b07ec43459b21dc76056e4fdf385a729",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/predictions-and-missingness.csv",
+      "bytes": 1038083,
+      "expected_sha256": "c58fa1e27e9bc60065d78dc6a54275a9e768e2089d57beb31abc0be9d1c06677",
+      "remote_sha256": "c58fa1e27e9bc60065d78dc6a54275a9e768e2089d57beb31abc0be9d1c06677",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/scores-by-group.csv",
+      "bytes": 6891,
+      "expected_sha256": "7de5a84f6adee2577396b2bb2bbcda4ea4ec05819aa79d66261db1b525c0b183",
+      "remote_sha256": "7de5a84f6adee2577396b2bb2bbcda4ea4ec05819aa79d66261db1b525c0b183",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/scores-by-station.csv",
+      "bytes": 26209,
+      "expected_sha256": "c555a1b9fca4e1ef718a9dca415f6b4bd4de3bbdaecc0b2858b52b53326a7f7b",
+      "remote_sha256": "c555a1b9fca4e1ef718a9dca415f6b4bd4de3bbdaecc0b2858b52b53326a7f7b",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/scores-common-external.csv",
+      "bytes": 3256,
+      "expected_sha256": "512b139834851649591802b24dc91b15d584f02bda0aad4f6f18ba0c79d87f34",
+      "remote_sha256": "512b139834851649591802b24dc91b15d584f02bda0aad4f6f18ba0c79d87f34",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/scores.csv",
+      "bytes": 3260,
+      "expected_sha256": "a635920c941e1a6a91cb63a8646b3cf8c1e98a5c86d4b54af9c59816051341da",
+      "remote_sha256": "a635920c941e1a6a91cb63a8646b3cf8c1e98a5c86d4b54af9c59816051341da",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/release/stations.csv",
+      "bytes": 325,
+      "expected_sha256": "a27f3f3725c185422f0f5e00bced19708d4fc2aac100db8e58f8012e17339216",
+      "remote_sha256": "a27f3f3725c185422f0f5e00bced19708d4fc2aac100db8e58f8012e17339216",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark-results/smoke/manifest.json",
+      "bytes": 33573,
+      "expected_sha256": "28972cb08928bec338dd9f3984bbf5c1013b04b6d6e5c43568fa58ae27b7ec31",
+      "remote_sha256": "28972cb08928bec338dd9f3984bbf5c1013b04b6d6e5c43568fa58ae27b7ec31",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "benchmark.py",
+      "bytes": 29422,
+      "expected_sha256": "00ff874bccede44bc8f23c888144ded8e5ebbd86c64275ecb6f639e4a69ca742",
+      "remote_sha256": "00ff874bccede44bc8f23c888144ded8e5ebbd86c64275ecb6f639e4a69ca742",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "build_benchmark_report.py",
+      "bytes": 36305,
+      "expected_sha256": "3584eea588c314b417e625e06ab3e1ca941316eb6c67353a9d71cfb3a561f145",
+      "remote_sha256": "3584eea588c314b417e625e06ab3e1ca941316eb6c67353a9d71cfb3a561f145",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "checksums.json",
+      "bytes": 3798,
+      "expected_sha256": "88e9409e9c73c3e8bf28f16419271edb3bc727af2a5ad75ae441795d754a7309",
+      "remote_sha256": "88e9409e9c73c3e8bf28f16419271edb3bc727af2a5ad75ae441795d754a7309",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "requirements-benchmark.txt",
+      "bytes": 81,
+      "expected_sha256": "76c3201317084ad6747770e7acb372fe353d71749155bd14f43730dddb54790c",
+      "remote_sha256": "76c3201317084ad6747770e7acb372fe353d71749155bd14f43730dddb54790c",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "test_benchmark.py",
+      "bytes": 4231,
+      "expected_sha256": "57aa2410453916476d086f99dc769c533caeb428e22967c32b58f9d7d4211520",
+      "remote_sha256": "57aa2410453916476d086f99dc769c533caeb428e22967c32b58f9d7d4211520",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "validate_upload.py",
+      "bytes": 3878,
+      "expected_sha256": "b1e35b56c1442161fbeb4c6f3df20ffcd44c72dc1c67903360deb363fdd76609",
+      "remote_sha256": "b1e35b56c1442161fbeb4c6f3df20ffcd44c72dc1c67903360deb363fdd76609",
+      "match": true,
+      "status": "matched"
+    },
+    {
+      "path": "verify_benchmark_results.py",
+      "bytes": 3797,
+      "expected_sha256": "dbc1b038c600e8fec3eb30a875e2e5320b7a760961c9c224cb81f8bb95f7f65a",
+      "remote_sha256": "dbc1b038c600e8fec3eb30a875e2e5320b7a760961c9c224cb81f8bb95f7f65a",
+      "match": true,
+      "status": "matched"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Publication allowlist. Local research data and evidence stay outside Git.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/benchmark.py
+!/benchmark-protocol.json
+!/requirements-benchmark.txt
+!/test_benchmark.py
+!/verify_benchmark_results.py
+!/bay-area-microclimate.ipynb
+!/docs/
+!/docs/**
+!/scripts/
+!/scripts/verify_publication.py

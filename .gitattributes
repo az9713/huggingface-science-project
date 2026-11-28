@@ -1,0 +1,6 @@
+# Preserve the recorded bytes of scientific artifacts across Git checkouts.
+benchmark.py -text whitespace=cr-at-eol
+benchmark-protocol.json -text whitespace=cr-at-eol
+bay-area-microclimate.ipynb -text whitespace=cr-at-eol
+# Matplotlib's multiline SVG path attributes contain intentional trailing spaces.
+docs/assets/*.svg -whitespace
