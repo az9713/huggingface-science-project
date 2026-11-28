@@ -127,6 +127,10 @@ After a full rerun, `python verify_benchmark_results.py` audits local scores, th
 
 The artifact is [az9713/bay-area-airport-temperature-benchmark](https://huggingface.co/datasets/az9713/bay-area-airport-temperature-benchmark). The link requires owner authorization.
 
+![Private Hugging Face dataset page for az9713/bay-area-airport-temperature-benchmark, showing the private badge and dataset card](docs/assets/huggingface_dataset_screenshot.png)
+
+*Evidence of our independent AI-for-science project on the Hugging Face Hub. The screenshot shows the personal repository under `az9713`, its **private** badge, dataset card and 4.21 MB file size.*
+
 1. Create a dataset under `az9713` with **Private** selected.
 2. Add a card with explicit train/validation/test paths, a consistent 37-column nullable schema, sources and limits.
 3. Upload 36 reviewed files with nested paths preserved, excluding credentials and raw caches.
@@ -162,4 +166,4 @@ docs/                          Live HTML site and aggregate evidence
 scripts/verify_publication.py   Public-file and local-link checks
 ```
 
-The site is static HTML/CSS/JavaScript and does not execute forecasts or accept credentials. Source copies, screenshots, detailed CSVs, downloaded data, private snapshots and local credentials are excluded by the publication allowlist.
+The site is static HTML/CSS/JavaScript and does not execute forecasts or accept credentials. The specifically approved dataset screenshot is included. Supplied source copies, other screenshots, detailed CSVs, downloaded data, private snapshots and local credentials remain excluded by the publication allowlist.
